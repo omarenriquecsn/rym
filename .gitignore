@@ -1,0 +1,20 @@
+node_modules/
+dist/
+**/dist/
+.env
+!.env.example
+!backend/.env.example
+*.log
+.DS_Store
+
+
+DEPLOY_WEBDOCK.md
+
+docker-compose.webdock.yml
+/
+id_rsa-rym
+
+
+publikey.txt
+MEMORIA_PROYECTO.md
+base de datos
